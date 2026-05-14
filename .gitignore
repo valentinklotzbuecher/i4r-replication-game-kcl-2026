@@ -1,0 +1,31 @@
+# Replication package (password-protected, shared separately)
+*.zip
+
+# Pre-event orientation materials (slides, chat logs)
+prep/
+
+# Data files (will be extracted from zip)
+data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Stata
+*.log
+*.smcl
+
+# IDE
+.idea/
+.vscode/
